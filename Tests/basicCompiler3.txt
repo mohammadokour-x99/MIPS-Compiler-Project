@@ -1,0 +1,13 @@
+int x;
+int y;
+int answer;
+x = 8;
+y = 5;
+if (x >= y) {
+    answer = x;
+} else {
+    answer = y;
+}
+print(answer);
+answer = (x > y) ? x : y;
+print(answer);
