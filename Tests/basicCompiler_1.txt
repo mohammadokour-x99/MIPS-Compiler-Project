@@ -1,0 +1,7 @@
+int a;
+int b;
+int result;
+a = 3;
+b = 4;
+result = (a + 2) * b;
+print(result);
